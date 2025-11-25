@@ -1,0 +1,11 @@
+UNIX Binaries for Python 1.1
+============================
+
+Here's a binary of Python 1.1 for the last machine types where I haven't
+received a 1.2 binary yet.
+
+You also need ../src/lib1.1.tar.gz and probably something from ../doc/.
+
+Files:
+
+sequent-pts-4.0.tar.gz		Sequent PTS 4.0
