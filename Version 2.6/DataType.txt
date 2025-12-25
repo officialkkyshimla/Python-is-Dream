@@ -1,0 +1,9 @@
+Python 2.6 give basic and advanced types.
+here ----
+basic---- int(Integer),str(string),boolean.
+Advanced---------
+1.sequence------list,tuple,unicode,xrange,buffer,str.
+2.unordered(unsequence)---set,dict.
+
+
+
