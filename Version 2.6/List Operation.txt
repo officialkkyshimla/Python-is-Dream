@@ -1,0 +1,37 @@
+List is Mutable(Dynamic or changeable) Data Type.
+my_list = [1,2,3,4]
+here my_list are List and we indexed both side as left to right count then positive whole number and right to left count negative number(except Zero and this start -1 to length.
+List have Operation------
+1.append(single item) in last palaced index.
+2.extend(another list or item) in last palaced index.
+3.insert(index,item) in given index palaced.
+4.remove(value of item) is removed first(if list have multiple item that remove first one)
+5.pop(value of item) is removed last indexed item.
+6.index(value of item) is find or give index of item(if list have multiple this choose only firstone if find all then go loop)
+7.count(value of item) is give total(present items) in list.
+8.sort(list,reverse=T/F) --This Method is ordered item  in ascending(F)/descending(T).
+9.Reverse(list) -- This method Reverse element(right to left).
+
+
+
+
+
+----Stack---(LIFO-last in first Out) --
+Basic opertion.
+---------------------------------------
+
+------Queue(FIFO-First in First Out)---
+inbuilt module collection.deque than 3 method extra(appendleft(append 0 position),extendleft,popleft).
+---------------------------------------
+
+
+list Comprehensions-----
+A short step of full syntax of for loop to add in list
+syntax --
+my_another_list = [x for x in xrange(3)]
+multi_dim_list = [[x,x*2] for x in xrange(3)]
+------------------------
+
+------------del----------
+remove single,many or all
+-------------------------
