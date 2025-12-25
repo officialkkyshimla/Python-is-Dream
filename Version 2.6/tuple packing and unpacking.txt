@@ -1,0 +1,9 @@
+Tuple are Ordered IMMUTABLE Collection.
+-----packing----
+my_tuple = (1,2,3)
+packed_tuple = (my_tuple,4)
+----------------
+
+------unpacking------
+a,b = packed_tuple
+---------------------
