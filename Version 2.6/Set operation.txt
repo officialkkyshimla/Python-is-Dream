@@ -1,0 +1,7 @@
+set are unordered Collection and this have unique value. Basic use include membership testing and eliminating duplicate entries.
+
+-----opertion-------
+1.union(|)--All items
+2.intersection(&)--Common items
+3.difference(-)--first items without common
+4.symmetric_difference(^)---All items without Common
